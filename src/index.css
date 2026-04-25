@@ -1,0 +1,52 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+body {
+  background-color: rgb(181, 235, 235);
+}
+
+* {
+  font-family: "Poppins", sans-serif;
+  color: rgb(11, 11, 76);
+}
+
+.buttons {
+  display: flex;
+  gap: 20px;
+}
+
+button {
+  padding: 15px 20px;
+  background-color: rgb(241, 148, 163);
+  margin-top: 0;
+}
+
+.btn-1 {
+  border: none;
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.btn-2 {
+  border: none;
+}
+
+.btn-3 {
+  border: none;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+.count {
+  margin: 0;
+  font-size: 100px;
+  color: rgb(11, 11, 76);
+}
